@@ -6,7 +6,7 @@
 
 Edit footprint text in batches in the **KiCad 10 PCB Editor**. Set different sizes and layers for references, values, free text and a custom field, then apply the changes to selected footprints or the entire board.
 
-**Version 1.0** · Testing release · KiCad IPC API · [Download](https://github.com/ozzysv/Footprint-Text-Tools/releases) · [Report an issue](https://github.com/ozzysv/Footprint-Text-Tools/issues)
+**Version 1.0** ·  KiCad IPC API · [Download](https://github.com/ozzysv/Footprint-Text-Tools/releases) · [Report an issue](https://github.com/ozzysv/Footprint-Text-Tools/issues)
 
 <img src="example.webp" alt="Footprint Text Tools" width="400">
 
