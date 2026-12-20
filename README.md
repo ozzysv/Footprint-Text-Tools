@@ -4,7 +4,7 @@ Edit footprint text in batches in the **KiCad 10 PCB Editor**. Set different siz
 
 **Version 1.0** · Testing release · KiCad IPC API · [Download](https://github.com/ozzysv/Footprint-Text-Tools/releases) · [Report an issue](https://github.com/ozzysv/Footprint-Text-Tools/issues)
 
-![Footprint Text Tools 1.0 dialog showing text dimensions, layer controls, alignment and selection options](example.webp)
+<img src="example.webp" alt="Footprint Text Tools" width="400">
 
 ## Installation
 
