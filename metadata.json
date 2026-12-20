@@ -1,0 +1,35 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v2",
+  "name": "Footprint Text Tools",
+  "description": "Edit footprint text layers, sizes, positions and field visibility.",
+  "description_full": "Batch-edit footprint text on selected footprints or the entire board. Set dimensions, layers and offsets, choose a shared custom field, and align text in mirrored views. This KiCad IPC plugin is a fork of kicad-text-postion-size by HaydenHu, modified by Sergiy Ozymok.",
+  "identifier": "com.github.ozzysv.footprinttexttools",
+  "type": "plugin",
+  "author": {
+    "name": "Sergiy Ozymok",
+    "contact": {
+      "github": "https://github.com/ozzysv"
+    }
+  },
+  "license": "GPL-3.0",
+  "resources": {
+    "homepage": "https://github.com/ozzysv/Footprint-Text-Tools",
+    "repository": "https://github.com/ozzysv/Footprint-Text-Tools",
+    "issues": "https://github.com/ozzysv/Footprint-Text-Tools/issues",
+    "upstream": "https://github.com/HaydenHu/kicad-text-postion-size"
+  },
+  "versions": [
+    {
+      "version": "1.0",
+      "status": "testing",
+      "kicad_version": "10.0",
+      "runtime": "ipc"
+    }
+  ],
+  "maintainer": {
+    "name": "Sergiy Ozymok",
+    "contact": {
+      "github": "https://github.com/ozzysv"
+    }
+  }
+}
