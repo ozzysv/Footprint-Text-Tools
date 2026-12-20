@@ -1,4 +1,4 @@
-# Footprint Text Tools
+# KiCad IPC plugin Footprint Text Tools
 
 Edit footprint text in batches in the **KiCad 10 PCB Editor**. Set different sizes and layers for references, values, free text and a custom field, then apply the changes to selected footprints or the entire board.
 
